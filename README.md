@@ -1,2 +1,11 @@
-# Gestion-des-t-ches
-Gestion des tâches avec : Une fonctionnalité d'ajout de tâches, une fonctionnalité de suppression de tâches.
+# Gestion-des-taches :
+Gestion des tâches avec : Une fonctionnalité d'ajout de tâches.
+- 
+-
+-
+
+Une fonctionnalité de suppression de tâches.
+-
+-
+-
+
